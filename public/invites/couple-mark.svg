@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="164 142 342 616" role="img" aria-label="Kelin va kuyov siluetlari">
+  <g fill="#cfb16b" color="#cfb16b">
+    <!-- ================= KUYOV ================= -->
+    <!-- soch -->
+    <path d="M206,198 C204,166 215,151 232,151 C252,151 263,168 258,196 C250,208 240,212 230,212 C218,212 212,206 206,198 Z"/>
+    <ellipse cx="230" cy="207" rx="25" ry="30"/>
+    <path d="M221,229 h18 v22 h-18 Z"/>
+    <!-- pidjak -->
+    <path d="M230,239 C207,239 189,252 183,277 C178,299 180,327 182,351 C180,383 176,419 174,449 L286,449 C284,419 280,383 278,351 C280,327 282,299 277,277 C271,252 253,239 230,239 Z"/>
+    <!-- shim -->
+    <path d="M184,428 C181,498 179,600 180,700 L181,740 L218,740 C220,692 222,632 226,572 L230,506 L234,572 C238,632 240,692 242,740 L279,740 L280,700 C281,600 279,498 276,428 Z"/>
+    <ellipse cx="197" cy="744" rx="25" ry="10"/>
+    <ellipse cx="263" cy="744" rx="25" ry="10"/>
+    <!-- qo'llar -->
+    <path d="M189,273 C179,307 177,341 183,373" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round"/>
+    <path d="M274,273 C288,305 296,337 302,363" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round"/>
+
+    <!-- ================= KELIN ================= -->
+    <!-- fata / shleyf -->
+    <path d="M398,186 C432,194 454,230 466,292 C480,374 488,486 490,606 C491,674 490,722 488,750 L436,750 C444,662 434,540 412,436 C402,344 404,258 392,214 Z"/>
+    <!-- soch va turmak -->
+    <path d="M355,216 C352,186 362,170 380,170 C398,170 408,184 406,206 Z"/>
+    <circle cx="405" cy="202" r="16"/>
+    <ellipse cx="379" cy="216" rx="24" ry="28"/>
+    <path d="M371,236 h16 v20 h-16 Z"/>
+    <ellipse cx="396" cy="254" rx="24" ry="21"/>
+    <!-- ko'ylak yuqori qismi -->
+    <path d="M379,244 C364,244 352,254 348,274 L342,336 C340,356 344,372 350,384 L410,384 C416,372 420,356 418,336 L412,274 C408,254 394,244 379,244 Z"/>
+    <!-- etak -->
+    <path d="M349,374 C330,436 316,532 308,634 C302,700 300,738 300,752 C346,760 442,760 480,752 C478,730 472,690 464,634 C450,532 428,436 410,374 Z"/>
+    <!-- qo'llar -->
+    <path d="M350,272 C336,306 322,336 306,360" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round"/>
+    <path d="M410,276 C420,308 420,344 408,372" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round"/>
+    <!-- birlashgan qo'llar -->
+    <circle cx="301" cy="364" r="11"/>
+  
+    <circle cx="396" cy="392" r="12"/>
+    <circle cx="418" cy="386" r="11"/>
+    <circle cx="408" cy="406" r="10"/>
+    <circle cx="428" cy="404" r="8"/>
+    <path d="M400,414 C398,438 394,456 388,472 M414,416 C416,440 416,458 414,474" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
