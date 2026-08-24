@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { config } from './config'
+import { asset } from './asset'
 import Intro from './components/Intro'
 import Hero from './components/Hero'
 import Message from './components/Message'
@@ -88,7 +89,7 @@ export default function App() {
       </main>
 
       {config.music ? (
-        <audio ref={audioRef} src={config.music} loop preload="auto" />
+        <audio ref={audioRef} src={asset(config.music)} loop preload="auto" />
       ) : null}
 
       {config.music && !introActive ? (

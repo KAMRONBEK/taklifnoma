@@ -1,4 +1,5 @@
 import { config } from '../config'
+import { asset } from '../asset'
 
 /** Bosh rasm va juftlik ismi */
 export default function Hero() {
@@ -15,7 +16,7 @@ export default function Hero() {
         <span className="corner corner--br" aria-hidden="true" />
         <img
           className="hero__photo"
-          src={config.coverImage}
+          src={asset(config.coverImage)}
           alt={`${config.groom} va ${config.bride}`}
           loading="eager"
         />

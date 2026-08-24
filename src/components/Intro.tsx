@@ -1,4 +1,5 @@
 import { config } from '../config'
+import { asset } from '../asset'
 
 type Props = {
   active: boolean
@@ -23,7 +24,7 @@ export default function Intro({ active, onOpen }: Props) {
         {config.silhouette ? (
           <img
             className="intro__couple"
-            src={config.silhouette}
+            src={asset(config.silhouette)}
             alt=""
             aria-hidden="true"
           />

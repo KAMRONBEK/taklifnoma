@@ -30,6 +30,7 @@ function htmlMeta() {
 
 export default defineConfig({
   plugins: [react(), htmlMeta()],
-  // GitHub Pages'da repo ichida joylashtirsangiz: base: '/taklifnoma/'
-  base: '/',
+  // GitHub Pages repo ichida turgani uchun SITE_BASE=/taklifnoma/ beriladi
+  // (Netlify / Vercel / o'z domeningizda hech narsa berilmaydi — '/' bo'lib qoladi).
+  base: process.env.SITE_BASE || '/',
 })

@@ -93,8 +93,8 @@ export const config = {
 
   /** SEO / Telegram'da havola ulashilganda ko'rinadigan ma'lumot */
   seo: {
-    siteUrl: 'https://nasim-zulxumor.pages.dev',
-    previewImage: '/previews/preview.jpg',
+    siteUrl: 'https://kamronbek.github.io/taklifnoma',
+    previewImage: '/previews/preview.png',
   },
 
   /** Sahifadagi barcha matnlar (o'zbekcha) */
