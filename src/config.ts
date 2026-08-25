@@ -16,11 +16,11 @@ export const config = {
   initials: ['N', 'Z'],
 
   /** To'y sanasi va vaqti. ISO format, +05:00 = O'zbekiston vaqti. */
-  weddingDateISO: '2026-09-06T19:00:00+05:00',
+  weddingDateISO: '2026-09-06T16:00:00+05:00',
   /** Ekranda ko'rinadigan sana matni */
   weddingDateText: '6 SENTABR, 2026',
   /** Marosim boshlanish vaqti */
-  time: '19:00',
+  time: '16:00',
 
   /** To'yxona nomi (katta harflarda chiroyli chiqadi) */
   venue: "FAYZ TO'YXONASI",
